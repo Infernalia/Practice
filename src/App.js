@@ -7,7 +7,7 @@ function App() {
 
    return(
 
-      <div>
+      <div basename="/Practice" className="App">
 
           <nav>
 
